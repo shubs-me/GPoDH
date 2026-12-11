@@ -7,6 +7,12 @@
       "episodeNumber": 28,
       "bio": "Keith Grimes is a Primary Care Physician and AI safety expert. He is founder and CEO of Curistica.",
       "transistorUrl": "https://share.transistor.fm/s/5849e22c",
+      "themes": [
+        "AI safety",
+        "patient value",
+        "human connection",
+        "operational efficiency"
+      ],
       "slug": "start with problem",
       "featured": false,
       "guestRole": "Founder and CEO, Curistica",
