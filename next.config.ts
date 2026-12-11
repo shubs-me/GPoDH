@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    //unoptimized: true
+    unoptimized: true
     // Serve WebP where supported. (AVIF was dropped: Vercel's on-demand AVIF
     // encode could time out for some images at certain sizes, showing a broken
     // image — most visibly the promo photo on mobile. WebP is near-identical
