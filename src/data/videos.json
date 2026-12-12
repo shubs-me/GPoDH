@@ -1,6 +1,15 @@
 {
   "videos": [
     {
+      "id": "45",
+      "slug": "healthcare-ai-start-with-the-problem-not-the-tech",
+      "title": "Healthcare AI: Start With the Problem, Not the Tech",
+      "description": "I spoke to AI Safety legend Keith Grimes for a special hot takes on AI hype at Future Health. Finally got round to editing this and boy is it good. Keith is one of the OGs of digital health and we’ve been friends for a long time. To hear someone I’ve always regarded as an AI evangelist talk so much sense, about first principles and so critically gives me hope.…",
+      "youtubeVideoId": "yW0ea4cXL2k",
+      "date": "Dec 2026",
+      "tags": []
+    },
+    {
       "id": "44",
       "slug": "the-future-of-ai-in-global-health-research",
       "title": "The future of AI in Global Health research",
