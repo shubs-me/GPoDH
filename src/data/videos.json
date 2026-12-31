@@ -1,6 +1,15 @@
 {
   "videos": [
     {
+      "id": "46",
+      "slug": "ai-meets-the-messiness-of-health-a-nature-editors-top-3-papers",
+      "title": "AI Meets the Messiness of Health: A Nature Editor's Top 3 Papers",
+      "description": "I had the chance to sit down (virtually) with Nature Health’s very own Senior Editor Lorenzo Righetto on the GPODH show. I think it is a good one to end 2026 or start 2027 with. You’ll see from the episode with Peiling and Rohit that I’m also trying to get a sense of where academic journals are headed and speaking to a few, what does the future look like?…",
+      "youtubeVideoId": "qofOUAakETQ",
+      "date": "Dec 2026",
+      "tags": []
+    },
+    {
       "id": "45",
       "slug": "healthcare-ai-start-with-the-problem-not-the-tech",
       "title": "Healthcare AI: Start With the Problem, Not the Tech",
